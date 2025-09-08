@@ -1,0 +1,16 @@
+{
+    "npc_id": "old_man",
+    "name": "The Old",
+    "dialogues": {
+        "condition": [], 
+        "priority":50,
+        "nodes":[
+            {
+                "id": "first_contact",
+                "text": [
+                    {"speaker": "old_man", "content": "Hello, young man."}
+                ]
+            }
+        ]
+    }
+}

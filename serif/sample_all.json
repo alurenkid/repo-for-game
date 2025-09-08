@@ -1,0 +1,36 @@
+{
+    "npc_id": "old_man",
+    "name": "The Old",
+    "dialogues": {
+        "condition": [], 
+        "priority":50,
+        "nodes":[
+            {
+                "id": "first_contact",
+                "text": [
+                    {"speaker": "old_man", "content": "Hello, young man.", "portrait": "old_man_normal"},
+                    {"speaker": "hero", "content": "Hi.", "portrait": "hero_normal"},
+                    {"speaker": "old_man", "content": "You must stop here.", "portrait": "old_man_normal"},
+                    {"speaker": "old_man", "content": "You will die if you go on."}
+                ],
+                "choices": ["OK, I will stop.", "Sorry, but I have to."],
+                "next_id": ["first_contact_after_first_option_A", "first_contact_after_first_option_B"]
+            },
+            {
+                "id": "first_contact_after_first_option_A",
+                "text": [
+                    {"speaker": "old_man", "content": "Good. Now please turn back to your daily life.", "portrait": "old_man_normal"}
+                ],
+                "set_flag": "old_man_after_first_contact"
+            },
+            {
+                "id": "first_contact_after_first_option_B",
+                "text": [
+                    {"speaker": "old_man", "content": "Oh...A new young man to die.", "portrait": "old_man_sad"},
+                    {"speaker": "hero", "content": "Be calm. I will be back.", "portrait": "hero_smile"},
+                    {"speaker": "old_man", "content": "Everyone said that has died.", "portrait": "old_man_sad"}
+                ]
+            }
+        ]
+    }
+}
