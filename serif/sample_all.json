@@ -1,0 +1,21 @@
+{
+    "npc_id": "old_man",
+    "name": "The Old",
+    "dialogues": {
+        "condition": [], 
+        "priority":50,
+        "nodes":[
+            {
+                "id": "first_contact",
+                "text": [
+                    {"speaker": "old_man", "content": "Hello, young man.", "portrait": "old_man_normal"},
+                    {"speaker": "hero", "content": "Hi.", "portrait": "hero_normal"},
+                    {"speaker": "old_man", "content": "You must stop here.", "portrait": "old_man_normal"},
+                    {"speaker": "old_man", "content": "You will die if you go on."}
+                ],
+                "choices": ["OK, I will stop.", "Sorry, but I have to."],
+                "next_id": "first_contact_after_first_option"
+            }
+        ]
+    }
+}
