@@ -1,0 +1,49 @@
+{
+    "event_id": "first_event",
+    "name": "起点",
+    "nodes": [
+        {
+            "id": "node_1",
+            "text": [
+                {"speaker": "unknown", "content": "醒......", "cg": "all_black"},
+                {"speaker": null, "content": "好困......根本不想动......"},
+                {"speaker": "unknown", "content": "醒醒......"}
+            ],
+            "choices": ["醒来", "不醒来"],
+            "next_id": ["node_wake", "node_1_do_not_wake"]
+        },
+        {
+            "id": "node_wake",
+            "text": [
+                {"speaker": "unknown", "content": "哦哦，醒了欸。", "cg": "god_room", "portrait": "sennia"},
+                {"speaker": "unknown", "content": "桀桀桀。要把睡觉的人弄醒，泼一盆水永远是最快的。", "portrait": "videl", "condition": ["first_event_waken_by_water"]}
+            ]
+        }
+    ]
+}
+
+お...き......
+眠い......まるで起きたくない。
+おき......て......
+[起きる, 起きない]
+うるさいな...放っておいてくれないかな...
+...えい。
+(...踏まれた気がする)
+[起きる, 起きない]
+んー
+......
+...
+(静かになった)
+...
+......
+えいっしゅ、えいっしゅ。
+(声が近づいてくる)
+[起きる, 起きない]
+パシャー
+CG: 神がバケツの中の水を床で寝ている主人公にぶっかけるシーン
+(.....さっきのは水を汲みに行ったのか)
+おお、起きた。
+ケッケッケ、寝る人には水。これが定番だぜ。
+[誰だ, 何のつもりだ, 寝たい]
+1. 俺様か？俺様の名はビデルだ。ビデル様って呼べ。
+　そして私は神だよ。
