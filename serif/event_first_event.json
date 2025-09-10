@@ -40,7 +40,7 @@
         {
             "id": "node_1_do_not_wake_third",
             "text": [
-                {"speaker": null, "content": "哗啦——", "cg": "first_event_split_water", "show_cg": "sudden", "flicker": true, "set_flag": ["first_event_waken_by_water"]},
+                {"speaker": null, "content": "\\{flicker}哗啦——", "cg": "first_event_split_water", "show_cg": "sudden", "set_flag": ["first_event_waken_by_water"]},
                 {"speaker": "hero", "name": "主角", "content": "我去......", "portrait": "hero_speechless"},
                 {"speaker": "hero", "name": "主角", "content": "（原来刚才是去接水了）"}
             ],
